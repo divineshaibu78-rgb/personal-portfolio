@@ -1,0 +1,1 @@
+TODO: Replace with your PDF résumé at /public/resume.pdf and update personal.resume in src/config/portfolio.ts.

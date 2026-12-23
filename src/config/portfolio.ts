@@ -1,0 +1,16 @@
+// TODO: Replace sample content with your own details before publishing.
+// Change contact info in personal.email/location and social.*; replace the profile image in public/images/;
+// replace /public/resume.pdf and update personal.resume; add projects to projects[];
+// update contact.formEndpoint with your Formspree URL; change theme.accentColor to rebrand.
+export const portfolioConfig = {
+ personal: { name: 'Alex Morgan', tagline: 'Design-minded developer building thoughtful digital experiences.', bio: 'I turn complex ideas into clear, useful, and memorable products for the web.', about: ['I’m a creative developer who enjoys bringing ideas to life through considered design and clean, dependable code. I care about the details: how a page feels, how quickly it responds, and whether it makes someone’s day easier.', 'My approach blends curiosity, collaboration, and a focus on the people using what I build. I’m always learning, experimenting with new tools, and looking for meaningful problems to solve.'], location: 'Abuja, Nigeria', availability: 'Open to opportunities', currentFocus: 'Crafting useful digital products', photo: '/images/profile-placeholder.svg', resume: '/resume-placeholder.txt', email: 'hello@example.com' },
+ social: { github: 'https://github.com/yourusername', linkedin: 'https://linkedin.com/in/yourusername', twitter: 'https://twitter.com/yourusername' },
+ projects: [
+  { title: 'Studio North', description: 'A refined digital home for an independent creative studio, built to turn curious visitors into confident clients.', image: '/images/project-1.svg', tags: ['Next.js','TypeScript','Tailwind'], demoUrl: 'https://example.com', repoUrl: 'https://github.com/yourusername/studio-north', category: 'Web' },
+  { title: 'Goodspace', description: 'A calm, focused workspace concept that makes everyday planning feel lighter and more intentional.', image: '/images/project-2.svg', tags: ['React','Framer Motion','CSS'], demoUrl: 'https://example.com', repoUrl: 'https://github.com/yourusername/goodspace', category: 'Product' },
+  { title: 'Forma Commerce', description: 'A modern storefront experience with thoughtful product discovery and a frictionless shopping journey.', image: '/images/project-3.svg', tags: ['Next.js','Stripe','UI Design'], demoUrl: 'https://example.com', repoUrl: 'https://github.com/yourusername/forma', category: 'Web' }
+ ],
+ skills: { Languages: ['TypeScript','JavaScript','HTML & CSS','Python'], Frameworks: ['Next.js','React','Tailwind CSS','Node.js'], Tools: ['Git & GitHub','Figma','Vercel','VS Code'], 'Design & craft': ['Responsive design','Accessibility','Prototyping','Design systems'] },
+ experience: [ { role: 'Independent Developer', company: 'Freelance', period: '2023 — Present', description: ['Designing and developing responsive web experiences for ideas and growing brands.','Working across the full build process, from early concepts to polished delivery.'] }, { role: 'Frontend Development', company: 'Learning & selected projects', period: '2021 — 2023', description: ['Built a foundation in modern web technologies through practical projects.','Developed an eye for accessible interfaces, reusable components, and maintainable code.'] } ],
+ contact: { formEndpoint: 'https://formspree.io/f/YOUR_ID' }, theme: { accentColor: '#8b5cf6' }
+} as const;
